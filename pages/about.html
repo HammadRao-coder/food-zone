@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Us</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins;
+}
+
+body{
+  background:#0f0f0f;
+  color:#fff;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+  font-size:40px;
+}
+
+p{
+  line-height:1.7;
+  margin-bottom:15px;
+  color:#ccc;
+}
+
+.section{
+  margin-top:40px;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.card{
+  flex:1;
+  min-width:250px;
+  background:#1a1a1a;
+  padding:20px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.highlight{
+  color:#ff3d00;
+  font-weight:bold;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .container{
+    padding:40px 25px;
+  }
+
+  h1{
+    font-size:34px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .container{
+    padding:30px 15px;
+  }
+
+  h1{
+    font-size:28px;
+  }
+
+  p{
+    font-size:15px;
+  }
+
+  /* cards stack vertically */
+  .cards{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .card{
+    min-width:100%;
+  }
+
+  h2{
+    font-size:22px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+  h1{
+    font-size:24px;
+  }
+
+  p{
+    font-size:14px;
+  }
+
+  .card{
+    padding:15px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>About Us</h1>
+
+<p>
+Welcome to <span class="highlight">FoodZone</span> – your ultimate destination for delicious, fresh, and high-quality fast food. We are passionate about delivering amazing taste and unforgettable experiences to our customers.
+</p>
+
+<p>
+Founded with the vision of providing premium fast food at affordable prices, FoodZone has quickly become a favorite spot for food lovers. Whether you're craving juicy burgers, cheesy pizzas, or crispy fried chicken, we have something for everyone.
+</p>
+
+<div class="section">
+<h2>Our Mission</h2>
+<p>
+Our mission is to serve fresh, hygienic, and high-quality food while maintaining the best standards of taste and service. We believe in customer satisfaction and aim to exceed expectations with every order.
+</p>
+</div>
+
+<div class="section">
+<h2>Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍔 Fresh Ingredients</h3>
+<p>We use only the freshest and highest quality ingredients in all our meals.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Fast Delivery</h3>
+<p>Quick and reliable delivery service to get your food hot and fresh.</p>
+</div>
+
+<div class="card">
+<h3>⭐ Best Taste</h3>
+<p>Our recipes are crafted to deliver the best taste experience every time.</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Our Story</h2>
+<p>
+FoodZone started as a small idea with a big dream — to bring restaurant-quality fast food to everyone. Over time, we have grown into a trusted brand known for taste, quality, and service.
+</p>
+</div>
+
+<div class="section">
+<h2>Our Vision</h2>
+<p>
+To become a leading fast food brand recognized for innovation, quality, and customer satisfaction across the country.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
